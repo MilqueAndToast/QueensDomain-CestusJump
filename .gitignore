@@ -1,0 +1,13 @@
+bin/
+obj/
+build/
+out/
+*.pak
+*.uasset
+*.uexp
+*.sav
+*.log
+*.dll
+*.exe
+*.zip
+.vs/
